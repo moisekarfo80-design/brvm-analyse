@@ -558,7 +558,8 @@ function propositionMois(montant, profil) {
 
 // ---------- portefeuille : suivi + mes actions
 function portefeuille() {
-  return seg("pf", [["suivi", "Mon suivi"], ["actions", "Mes actions"]], vuePf, "vuepf") + (vuePf === "suivi" ? suivi() : mesActions());
+  return seg("pf", [["suivi", "Mon suivi"], ["actions", "Mes actions"], ["diag", "Diagnostic"]], vuePf, "vuepf")
+    + (vuePf === "suivi" ? suivi() : vuePf === "diag" ? ecranDiagnostic() : mesActions());
 }
 
 function suivi() {
@@ -620,6 +621,7 @@ function mesActions() {
     ${pf.length ? `<div class="gris" style="margin-top:8px">Frais fixes ${esc(frais.sgi)} estimés : ${fcfa(fixes)} par an (${valeur ? nb(fixes / valeur * 100) : "—"} % du portefeuille)${valeur && fixes / valeur > 0.03 ? ". C'est beaucoup au début : cette part baisse vite quand le portefeuille grandit" : ""}.</div>` : ""}
   </div>
   <div class="liste">${lignes || `<div class="vide-etat"><b>Aucune action pour l'instant</b><p>Ouvre une action dans le classement et touche « Ajouter à mon portefeuille ».</p><button class="bouton second" data-onglet="classement">Voir le classement</button></div>`}</div>
+  <button class="carte appel" data-vuepf="diag"><span class="pict">🩺</span><span><b>Diagnostic de mon portefeuille</b><div class="gris">Envoie une capture de ton compte titres : je te dis quoi améliorer.</div></span>${ICONES.chev}</button>
   <button class="bouton second" data-dividende style="margin-bottom:12px">💰 J'ai reçu un dividende</button>
   <div class="carte">
     <h3>Frais de ma SGI</h3>

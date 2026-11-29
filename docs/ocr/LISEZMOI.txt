@@ -1,0 +1,4 @@
+Outil de lecture de texte utilise par le volet « Diagnostic de mon portefeuille ».
+- tesseract.js 5.1.1 et tesseract.js-core 5.1.1 (https://github.com/naptha/tesseract.js), licence Apache 2.0.
+- Donnees de langue anglaise « eng » 4.0.0_best_int (https://github.com/tesseract-ocr/tessdata), licence Apache 2.0.
+Les fichiers sont heberges avec l'application : l'image est lue sur le telephone et n'est envoyee nulle part.
