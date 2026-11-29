@@ -340,9 +340,10 @@ function accueil() {
   return `
   <section class="meteo" aria-label="Météo de la bourse">
     ${sceneMeteo(D.meteo.code)}
-    <div class="etiq">Météo de la bourse</div>
-    <div class="gros-mot">${{ soleil: "Bon marché", nuageux: "Dans la normale", pluie: "Chère" }[D.meteo.code]}</div>
+    <div class="etiq">Météo de la bourse : ${{ soleil: "ensoleillée", nuageux: "nuageuse", pluie: "pluvieuse" }[D.meteo.code]}</div>
+    <div class="gros-mot">${{ soleil: "Bon marché", nuageux: "Prix dans la normale", pluie: "Chère" }[D.meteo.code]}</div>
     <p>${m[2]}</p>
+    ${D.marche.variation_depuis_ref != null && Math.abs(D.marche.variation_depuis_ref) >= 2 ? `<div class="tendance-meteo">${D.marche.variation_depuis_ref < 0 ? "▼ La bourse baisse" : "▲ La bourse monte"} : ${D.marche.variation_depuis_ref > 0 ? "+" : "−"}${nb(Math.abs(D.marche.variation_depuis_ref), 0)} % depuis le ${dateFr(D.marche.ref_date)}</div>` : ""}
     <div class="chiffres"><div><b>${Math.round(D.meteo.part_actions * 100)} %</b><span>en actions</span></div><div><b>${nb(D.marche.per)}</b><span>PER moyen</span></div><div><b>${nb(D.marche.rendement)} %</b><span>rendement</span></div></div>
   </section>
   ${!profil ? `<button class="carte appel" data-quiz><span class="pict">🧭</span><span><b>Quel investisseur es-tu ?</b><div class="gris">5 questions, 1 minute. L'application s'adapte à ta réponse.</div></span>${ICONES.chev}</button>` : ""}
