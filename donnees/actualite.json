@@ -11272,6 +11272,38 @@
 ],
 "UNLC": [
 {
+"date": "2026-12-01",
+"titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI – SDTM",
+"url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_sdtm_ci.pdf",
+"type": "capital",
+"vu_le": "2026-12-01",
+"lu": true
+},
+{
+"date": "2026-12-01",
+"titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - UNILEVER OVERSEAS HOLDINGS LIMITED",
+"url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_ambition_international_limited.pdf",
+"type": "capital",
+"vu_le": "2026-12-01",
+"lu": true
+},
+{
+"date": "2026-12-01",
+"titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - ASPIRATION HOLDING LIMITED",
+"url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_aspiration_holding_limited.pdf",
+"type": "capital",
+"vu_le": "2026-12-01",
+"lu": true
+},
+{
+"date": "2026-12-01",
+"titre": "Communiqué - Déclaration de franchissement de seuil UNILEVER CI - AMBITION INTERNATIONAL LIMITED",
+"url": "https://www.brvm.org/sites/default/files/20261130_-_communique_-_declarations_de_franchissement_de_seuil_unilever_ci_-_ambition_international_limited_1.pdf",
+"type": "capital",
+"vu_le": "2026-12-01",
+"lu": true
+},
+{
 "date": "2026-03-12",
 "titre": "UNILEVER CI : Avis de convocation - Assemblée Générale Ordinaire",
 "url": "https://www.brvm.org/sites/default/files/20260311_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_unilever_ci.pdf",
@@ -31112,7 +31144,7 @@
 ],
 "_info": {
 "version": 5,
-"maj": "2026-11-30",
-"documents_lus": 0
+"maj": "2026-12-01",
+"documents_lus": 4
 }
 }
