@@ -1,12 +1,12 @@
-    communiques ligne brute : <td>UNLC</td><td class="text-right">43 000</td><td class="text-right">7,50% <span class="icone-seance good"></span></td> 
+    communiques ligne brute : <td>Valeur des transactions</td><td class="text-right">808 959 672 FCFA</td><td></td> 
   communiques : 30 annonces (2 sans société reconnue)
-    convocations-assemblees-generales ligne brute : <td>UNLC</td><td class="text-right">43 000</td><td class="text-right">7,50% <span class="icone-seance good"></span></td> 
+    convocations-assemblees-generales ligne brute : <td>Valeur des transactions</td><td class="text-right">808 959 672 FCFA</td><td></td> 
   convocations-assemblees-generales : 30 annonces (0 sans société reconnue)
-    changements-de-dirigeants ligne brute : <td>UNLC</td><td class="text-right">43 000</td><td class="text-right">7,50% <span class="icone-seance good"></span></td> 
+    changements-de-dirigeants ligne brute : <td>Valeur des transactions</td><td class="text-right">808 959 672 FCFA</td><td></td> 
   changements-de-dirigeants : 30 annonces (0 sans société reconnue)
-    franchissements-de-seuil ligne brute : <td>UNLC</td><td class="text-right">43 000</td><td class="text-right">7,50% <span class="icone-seance good"></span></td> 
+    franchissements-de-seuil ligne brute : <td>Valeur des transactions</td><td class="text-right">808 959 672 FCFA</td><td></td> 
   franchissements-de-seuil : 30 annonces (1 sans société reconnue)
-    dividendes ligne brute : <td>UNLC</td><td class="text-right">43 000</td><td class="text-right">7,50% <span class="icone-seance good"></span></td> 
+    dividendes ligne brute : <td>SOGC</td><td class="text-right">7 800</td><td class="text-right">6,05% <span class="icone-seance good"></span></td> 
   dividendes : 20 paiements (1 sans société reconnue)
     SOGC   2026-11-16 autre      SOGB CI : Communiqué de Presse 
     SOGC   2026-11-16 dirigeants SOGB CI : Changement important dans la Direction 
@@ -83,9 +83,9 @@
     SIBC   2026-11-02 resultats  SIB CI : Rapport d'activités - 3e trimestre 2026 | De ce troisième trimestre 2026, la Société Ivoirienne de Banque (SIB) aﬃche un r
     SIBC   2026-09-28 resultats  SIB CI : Rapport d'activités - 1er semestre 2026 | La Société Ivoirienne de Banque (SIB) clôture le semestre sur un Résultat Net de
     SIBC   2026-09-28 resultats  SIB CI : Attestation des Commissaires Aux Comptes - 1er semestre 2026 
+    BOAM   2026-12-07 resultats  BOA Mali : Rapport d'activités - 3e trimestre 2026 
     BOAM   2026-09-23 resultats  BOA MALI : Rapport d'activités - 1er semestre 2026 
     BOAM   2026-06-23 resultats  BOA MALI : Rapport d'activités - 1er trimestre 2026 
-    BOAM   2026-06-02 dividende  Dividende exercice 2025 : 305,04 FCFA par action 
     ORAC   2026-10-28 resultats  ORANGE CI : Rapport d'activités - 3e trimestre 2026 | T3_2026 40 351 188,6 Résultat Net, données IFRS Le résultat net consolidé s’élèv
     ORAC   2026-10-08 resultats  ORANGE CI : Rapport d'activités - 1er semestre 2026 | Résultat Net, données IFRS S1_2025 37 364 109,3 Le résultat net consolidé s’élèv
     ORAC   2026-10-08 resultats  ORANGE CI : Attestation des Commissaires Aux Comptes sur le rapport d' 
@@ -153,4 +153,4 @@
     BBGC   2026-09-24 resultats  BRIDGE BANK GROUP CI : Rapport des Commissaires Aux Comptes - 1er seme 
     BBGC   2026-09-24 resultats  BRIDGE BANK GROUP CI : 1er semestre 2026 
   Sociétés non reconnues : AFINHAB (Ex-CRRH-UEMOA) (1); FIDELIS FINANCE (1); Franchissement de seuil - MOVIS CI - Exe (1); TOTAL (1)
-Actualite : 48 societes, 0 nouvelle(s) publication(s), 0 document(s) lu(s)
+Actualite : 48 societes, 1 nouvelle(s) publication(s), 1 document(s) lu(s)
