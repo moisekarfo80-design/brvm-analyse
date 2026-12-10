@@ -2387,6 +2387,14 @@
 ],
 "SNTS": [
 {
+"date": "2026-12-08",
+"titre": "SONATEL SN : Communiqué de Presse",
+"url": "https://www.brvm.org/sites/default/files/20261208_-_communique_de_presse_-_sonatel_sn.pdf",
+"type": "autre",
+"vu_le": "2026-12-10",
+"lu": true
+},
+{
 "date": "2026-10-29",
 "titre": "SONATEL SN : Rapport d'activités - 3e trimestre 2026",
 "url": "https://www.brvm.org/sites/default/files/20261029_-_rapport_dactivites_-_3e_trimestre_2026_-_sonatel_sn.pdf",
@@ -10813,6 +10821,14 @@
 }
 ],
 "ORGT": [
+{
+"date": "2026-12-09",
+"titre": "ORAGROUP TG : Communiqué",
+"url": "https://www.brvm.org/sites/default/files/20261209_-_communique_-_oragroup_tg.pdf",
+"type": "autre",
+"vu_le": "2026-12-10",
+"lu": true
+},
 {
 "date": "2026-11-12",
 "titre": "ORAGROUP TG : Rapport d'activités - 3e trimestre 2026",
@@ -31152,7 +31168,7 @@
 ],
 "_info": {
 "version": 5,
-"maj": "2026-12-09",
-"documents_lus": 0
+"maj": "2026-12-10",
+"documents_lus": 2
 }
 }
