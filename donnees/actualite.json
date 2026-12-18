@@ -10539,6 +10539,13 @@
 ],
 "SEMC": [
 {
+"date": "2026-12-18",
+"titre": "SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Générale Ordinaire",
+"url": "https://www.brvm.org/sites/default/files/20261216_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_sonoco_metal_packaging_siem_ci.pdf",
+"type": "assemblee",
+"vu_le": "2026-12-18"
+},
+{
 "date": "2025-12-17",
 "titre": "EVIOSYS PACKAGING SIEM CI : Changement de dénomination sociale",
 "url": "https://www.brvm.org/sites/default/files/20251217_-_communique_-_changement_de_denomination_sociale_-_eviosys_packaging_siem_ci.pdf",
@@ -13214,6 +13221,13 @@
 ],
 "SICC": [
 {
+"date": "2026-12-18",
+"titre": "SICOR CI : Avis de convocation - Assemblée Générale Ordinaire",
+"url": "https://www.brvm.org/sites/default/files/20261216_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_sicor_ci.pdf",
+"type": "assemblee",
+"vu_le": "2026-12-18"
+},
+{
 "date": "2026-06-12",
 "titre": "SICOR CI : Rapport d'activités annuel et Etats Financiers - Exercice 2024",
 "url": "https://www.brvm.org/sites/default/files/20260612_-_rapport_dactivites_annuel_et_etats_financiers_-_exercice_2025_-_sicor_ci.pdf",
@@ -13488,6 +13502,16 @@
 }
 ],
 "SLBC": [
+{
+"date": "2026-12-15",
+"titre": "SOLIBRA CI : Rapport d'activités - 3e trimestre 2026",
+"url": "https://www.brvm.org/sites/default/files/20261215_-_rapport_dactivites_-_3e_trimestre_2026_-_solibra_ci.pdf",
+"type": "resultats",
+"vu_le": "2026-12-18",
+"detail": "Le résultat net suit la même dynamique, avec une progression de +2 %",
+"sens": 1,
+"lu": true
+},
 {
 "date": "2026-10-30",
 "titre": "SOLIBRA CI : Rapport d'activités - 1er semestre 2026",
@@ -31168,7 +31192,7 @@
 ],
 "_info": {
 "version": 5,
-"maj": "2026-12-17",
-"documents_lus": 0
+"maj": "2026-12-18",
+"documents_lus": 1
 }
 }

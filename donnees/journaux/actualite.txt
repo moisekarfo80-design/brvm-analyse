@@ -1,12 +1,12 @@
-    communiques ligne brute : <td>Valeur des transactions</td><td class="text-right">972 810 415 FCFA</td><td></td> 
+    communiques ligne brute : <td>NEIC</td><td class="text-right">1 700</td><td class="text-right">7,26% <span class="icone-seance good"></span></td> 
   communiques : 30 annonces (2 sans société reconnue)
-    convocations-assemblees-generales ligne brute : <td>Valeur des transactions</td><td class="text-right">972 810 415 FCFA</td><td></td> 
+    convocations-assemblees-generales ligne brute : <td>Valeur des transactions</td><td class="text-right">7 993 175 419 FCFA</td><td></td> 
   convocations-assemblees-generales : 30 annonces (0 sans société reconnue)
-    changements-de-dirigeants ligne brute : <td>Valeur des transactions</td><td class="text-right">972 810 415 FCFA</td><td></td> 
+    changements-de-dirigeants ligne brute : <td>NEIC</td><td class="text-right">1 700</td><td class="text-right">7,26% <span class="icone-seance good"></span></td> 
   changements-de-dirigeants : 30 annonces (0 sans société reconnue)
-    franchissements-de-seuil ligne brute : <td>Valeur des transactions</td><td class="text-right">972 810 415 FCFA</td><td></td> 
+    franchissements-de-seuil ligne brute : <td>Valeur des transactions</td><td class="text-right">7 993 175 419 FCFA</td><td></td> 
   franchissements-de-seuil : 30 annonces (1 sans société reconnue)
-    dividendes ligne brute : <td>Valeur des transactions</td><td class="text-right">972 810 415 FCFA</td><td></td> 
+    dividendes ligne brute : <td>NEIC</td><td class="text-right">1 700</td><td class="text-right">7,26% <span class="icone-seance good"></span></td> 
   dividendes : 20 paiements (1 sans société reconnue)
     SOGC   2026-11-16 autre      SOGB CI : Communiqué de Presse 
     SOGC   2026-11-16 dirigeants SOGB CI : Changement important dans la Direction 
@@ -50,9 +50,9 @@
     LNBB   2026-10-28 resultats  LNB BN : Rapport d'activités - 3e trimestre 2026 | Le résultat net s’établit ainsi à 1 778 millions de FCFA, contre 1 034 millions 
     LNBB   2026-07-31 resultats  LNB BN : Rapport d'activités et rapport d'examen limité des Commissair | En dépit du recul du produit brut des jeux, le Résultat d'Exploitation et le Rés
     LNBB   2026-07-31 dividende  Dividende exercice 2025 : 164,1709 FCFA par action 
+    SEMC   2026-12-18 assemblee  SONOCO METAL PACKAGING SIEM CI : Avis de convocation - Assemblée Génér 
     SEMC   2025-12-17 dirigeants EVIOSYS PACKAGING SIEM CI : Changement de dénomination sociale 
     SEMC   2025-12-17 assemblee  EVIOSYS PACKAGING SIEM CI : Avis de convocation - Assemblée Générale O 
-    SEMC   2025-03-28 assemblee  EVIOSYS PACKAGING SIEM CÔTE D'IVOIRE : Avis de convocation à l'Assembl 
     ORGT   2026-12-09 autre      ORAGROUP TG : Communiqué 
     ORGT   2026-11-12 resultats  ORAGROUP TG : Rapport d'activités - 3e trimestre 2026 | Commentaires de la Direction Le résultat net consolidé au 3° trimestre 2026 s'ét
     ORGT   2026-10-09 resultats  ORAGROUP TG : Rapport d'activités - 1er semestre 2026 | Le résultat net s'établit à 18,5 milliards FCFA, en hausse de 1 % par rapport au
@@ -65,12 +65,12 @@
     ECOC   2026-10-27 resultats  ECOBANK CI : Rapport d'activités - 3e trimestre 2026 
     ECOC   2026-09-09 resultats  ECOBANK CI : Rapport d'activités - 1er semestre 2026 
     ECOC   2026-05-22 dividende  Dividende exercice 2025 : 888 FCFA par action 
+    SICC   2026-12-18 assemblee  SICOR CI : Avis de convocation - Assemblée Générale Ordinaire 
     SICC   2026-06-12 resultats  SICOR CI : Rapport d'activités annuel et Etats Financiers - Exercice 2 
     SICC   2026-05-16 assemblee  SICOR CI : Avis de convocation - Assemblée Générale Ordinaire 
-    SICC   2024-12-05 resultats  SICOR CI : Rapport annuel - Exercice 2023 
+    SLBC   2026-12-15 resultats  SOLIBRA CI : Rapport d'activités - 3e trimestre 2026 | Le résultat net suit la même dynamique, avec une progression de +2 %
     SLBC   2026-10-30 resultats  SOLIBRA CI : Rapport d'activités - 1er semestre 2026 
     SLBC   2026-07-29 dividende  Dividende exercice 2025 : 2 127 FCFA par action 
-    SLBC   2026-07-29 dividende  Dividende exercice 2025 : 2 127 FCFA net par action 
     STAC   2026-10-30 resultats  SETAO CI : Rapport d'activités - 3e trimestre 2026 | Le résultat net à fin septembre 2026 est une perte qui s’élève à 346 386 813 F C
     STAC   2026-10-30 resultats  SETAO CI : Rapport d'activités - 1er semestre 2026 
     STAC   2026-10-30 resultats  SETAO CI : Attestation des Commissaires Aux Comptes sur le rapport d'a 
@@ -153,4 +153,4 @@
     BBGC   2026-09-24 resultats  BRIDGE BANK GROUP CI : Rapport des Commissaires Aux Comptes - 1er seme 
     BBGC   2026-09-24 resultats  BRIDGE BANK GROUP CI : 1er semestre 2026 
   Sociétés non reconnues : AFINHAB (Ex-CRRH-UEMOA) (1); FIDELIS FINANCE (1); Franchissement de seuil - MOVIS CI - Exe (1); TOTAL (1)
-Actualite : 48 societes, 0 nouvelle(s) publication(s), 0 document(s) lu(s)
+Actualite : 48 societes, 3 nouvelle(s) publication(s), 1 document(s) lu(s)
