@@ -1,10 +1,12 @@
 {
- "date": "2026-12-30",
- "heure": "23:03",
- "ok": true,
+ "date": "2026-12-31",
+ "heure": "01:41",
+ "ok": false,
  "nb_actions": 48,
  "a_confirmer": [],
- "alertes": [],
+ "alertes": [
+  "cours identiques a la seance precedente : pas de seance aujourd'hui (jour ferie ?)"
+ ],
  "erreurs": [],
  "source": "https://www.brvm.org/fr/cours-actions/0"
 }
